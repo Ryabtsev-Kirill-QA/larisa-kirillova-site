@@ -5,6 +5,7 @@ theme = "PaperMod"
 
 defaultContentLanguage = "ru"
 defaultContentLanguageInSubdir = false
+disableKinds = ["taxonomy", "term"]
 
 enableRobotsTXT = true
 
